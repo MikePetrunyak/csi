@@ -1,0 +1,93 @@
+#csi-report-tabs-wrap {
+  flex-shrink: 0;
+  padding: 0 20px;
+  background: #0D1117;
+  border-bottom: none;
+  margin-bottom: 0;
+}
+#csi-report-tabs-wrap[hidden] { display: none !important; }
+.obr-report-tabs-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  padding: 6px 0 0;
+}
+.obr-report-period-tabs {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.obr-report-period-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px 7px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  background: #11141B;
+  color: #b0b0b0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  bottom: -1px;
+}
+.obr-report-period-tab:hover:not(.is-active) {
+  color: #ffffff;
+  border-color: rgba(79, 202, 101, 0.35);
+}
+.obr-report-period-tab.is-active {
+  background: #11141B;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.14);
+  z-index: 1;
+}
+.obr-report-period-tab-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #8b95a5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.52rem;
+  flex-shrink: 0;
+}
+.obr-report-period-tab.is-active .obr-report-period-tab-icon {
+  background: rgba(79, 202, 101, 0.2);
+  color: #4FCA65;
+}
+#csi-platform-report-root .page {
+  margin-top: 0;
+  gap: 0;
+  max-width: none;
+  width: 100%;
+  min-width: 0;
+}
+#csi-platform-report-root .csi-report-hero-shell { margin-top: 0; }
+#csi-platform-report-root .csi-report-hero-shell .hero-branding { padding-left: 64px; }
+#csi-platform-report-root .csi-report-tab-pane.is-active { margin-top: 10px; }
+#csi-platform-report-root .report-main-title {
+  display: block;
+  margin: 0 0 12px;
+  padding: 0;
+  color: #ffffff;
+}
+#csi-platform-report-root .report-subtitle {
+  display: block;
+  margin: 0;
+  padding: 0;
+  color: #b0b0b0;
+  font-size: 0.92rem;
+  line-height: 1.44;
+}

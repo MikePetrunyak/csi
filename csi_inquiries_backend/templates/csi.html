@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSI и Обращения</title>
+    <link rel="icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="/static/css/fonts.css">
+    <link rel="stylesheet" href="/static/css/icons.css">
+    <link rel="stylesheet" href="/static/css/analysis.css">
+    <link id="csi-report-theme" rel="stylesheet" href="/static/css/csi-report-theme.css">
+    <script defer src="/static/js/dialogs.js"></script>
+    <script defer src="/static/js/csi.js"></script>
+    <script defer src="/static/js/inquiries.js"></script>
+</head>
+<body>
+    <header class="header">
+        <a class="logo-block" id="logo" href="/">
+            <img src="/static/img/logotyp.png" alt="На главную">
+        </a>
+    </header>
+    <main class="csi-landing">
+        <div class="page-header">
+            <h1 class="page-title">
+                <img src="/static/img/voicee.png" alt="CSI">
+                CSI и Обращения
+            </h1>
+            <p class="page-description">Здесь можно сформировать отчёт CSI и проанализировать обращения</p>
+        </div>
+
+        <div class="cards-container">
+            <button type="button" class="card" id="csi-card" aria-haspopup="dialog" aria-controls="csi-modal">
+                <img src="/static/img/CSI_2.0.png" alt="CSI">
+            </button>
+            <button type="button" class="card" id="obr-card" aria-haspopup="dialog" aria-controls="obr-modal">
+                <img src="/static/img/Obr_2.0.png" alt="Анализ обращений">
+            </button>
+        </div>
+    </main>
+
+    <!-- Оценки CSI -->
+    <div class="modal-overlay" hidden id="csi-modal" role="dialog" aria-modal="true" aria-labelledby="csi-modal-title">
+        <div class="modal-content csi-modal-shell">
+            <button type="button" class="modal-close" id="close-csi-modal" aria-label="Закрыть">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body csi-modal-body">
+                <div class="csi-control-panel" id="csi-control-panel">
+                    <div class="modal-section csi-modal-head">
+                        <h2 class="modal-title" id="csi-modal-title">Оценки CSI</h2>
+                        <div class="csi-data-disclaimer-row">
+                            <span id="data-info" role="status">Загрузка периодов…</span>
+                        </div>
+                    </div>
+                    <div class="csi-dimmable-wrap" id="csi-dimmable-wrap">
+                        <form id="csi-form">
+                            <div class="modal-section">
+                                <span class="csi-field-label">Дивизион</span>
+                                <div class="csi-division-grid">
+                                    <label class="csi-division-card is-selected">
+                                        <input type="radio" id="broker-tribe" name="tribe" value="broker" checked>
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
+                                        <span class="csi-division-label">Brokerage</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="iin-tribe" name="tribe" value="iin">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-puzzle-piece"></i></span>
+                                        <span class="csi-division-label">ИиН</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="pfm-tribe" name="tribe" value="pfm">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-chart-pie"></i></span>
+                                        <span class="csi-division-label">PFM</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="si-tribe" name="tribe" value="si">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></span>
+                                        <span class="csi-division-label">СИ</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="event-type" class="form-label csi-field-label">Номер триггера</label>
+                                <select id="event-type" class="form-control" required>
+                                    <option value="">Выберите номер триггера</option>
+                                </select>
+                            </div>
+                            <div class="form-group csi-period-block">
+                                <label class="form-label csi-field-label">Период анализа</label>
+                                <div class="calendar-popup csi-period-embedded" id="period-popup">
+                                    <div class="calendar-header">
+                                        <button type="button" class="calendar-nav" id="csi-prev-year" aria-label="Предыдущий год">&lt;</button>
+                                        <span class="calendar-month" id="csi-calendar-year"></span>
+                                        <button type="button" class="calendar-nav" id="csi-next-year" aria-label="Следующий год">&gt;</button>
+                                    </div>
+                                    <div class="period-grid">
+                                        <div class="months-grid">
+                                            <button type="button" class="period-btn year-btn">Весь год</button>
+                                            <button type="button" class="period-btn month-btn">Янв</button>
+                                            <button type="button" class="period-btn month-btn">Фев</button>
+                                            <button type="button" class="period-btn month-btn">Март</button>
+                                            <button type="button" class="period-btn month-btn">Апр</button>
+                                            <button type="button" class="period-btn month-btn">Май</button>
+                                            <button type="button" class="period-btn month-btn">Июнь</button>
+                                            <button type="button" class="period-btn month-btn">Июль</button>
+                                            <button type="button" class="period-btn month-btn">Авг</button>
+                                            <button type="button" class="period-btn month-btn">Сен</button>
+                                            <button type="button" class="period-btn month-btn">Окт</button>
+                                            <button type="button" class="period-btn month-btn">Ноя</button>
+                                            <button type="button" class="period-btn month-btn">Дек</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="csi-submit-footer">
+                        <button type="submit" form="csi-form" class="csi-btn-primary" id="submit-btn">
+                            <span id="btn-text"><i class="fas fa-file-lines"></i> Сформировать отчёт</span>
+                        </button>
+                        <button type="button" class="csi-btn-clear" id="csi-clear-form-btn">Очистить</button>
+                    </div>
+                </div>
+                <div class="csi-results-panel" id="csi-results-panel">
+                    <div id="csi-results-content">
+                        <div id="csi-results-placeholder" class="csi-results-placeholder">
+                            <img class="csi-results-placeholder-img" src="/static/img/CSI_1.png" alt="" loading="lazy" decoding="async">
+                            <p class="csi-results-placeholder-text">Выберите дивизион, номер триггера и период, чтобы посмотреть оценки и комментарии.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="csi-report-view" class="csi-report-view" hidden>
+                    <div class="csi-report-main">
+                        <div class="csi-report-topbar">
+                            <div class="csi-report-breadcrumb">
+                                Оценки CSI / <span class="is-active" id="csi-report-breadcrumb-trigger">Отчёт</span>
+                            </div>
+                            <button type="button" class="csi-report-back-btn" id="csi-report-back-btn">
+                                <i class="fas fa-arrow-left"></i> Назад
+                            </button>
+                            <button type="button" class="csi-report-download-btn" id="csi-report-download-btn" hidden aria-label="Скачать отчёт в HTML" title="Скачать отчёт в HTML">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                        <div id="csi-report-view-body" class="csi-report-view-body"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Анализ обращений -->
+    <div class="modal-overlay" hidden id="obr-modal" role="dialog" aria-modal="true" aria-labelledby="obr-modal-title">
+        <div class="modal-content obr-modal-shell">
+            <button type="button" class="modal-close" id="close-obr-modal" aria-label="Закрыть">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body obr-modal-body">
+                <div class="obr-control-panel" id="obr-control-panel">
+                    <div class="modal-section obr-modal-head">
+                        <div class="obr-modal-head-top">
+                            <h2 class="modal-title" id="obr-modal-title">Анализ обращений</h2>
+                            <button type="button" class="obr-panel-toggle-btn" id="obr-panel-toggle-btn" aria-label="Свернуть меню" aria-expanded="true" title="Свернуть меню">
+                                <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <div class="csi-data-disclaimer-row">
+                            <span id="obr-data-info" role="status">Загрузка периодов…</span>
+                        </div>
+                    </div>
+                    <div class="obr-dimmable-wrap" id="obr-dimmable-wrap">
+                        <form id="obr-form">
+                            <div class="modal-section">
+                                <span class="csi-field-label">Дивизион</span>
+                                <div class="csi-division-grid obr-division-grid">
+                                    <label class="csi-division-card is-selected">
+                                        <input type="radio" id="broker-tribe-obr" name="tribe-obr" value="broker" checked>
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
+                                        <span class="csi-division-label">Brokerage</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="sbszh-tribe-obr" name="tribe-obr" value="sbszh">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-shield-heart"></i></span>
+                                        <span class="csi-division-label">СБСЖ</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="ukp-tribe-obr" name="tribe-obr" value="ukp">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-chart-pie"></i></span>
+                                        <span class="csi-division-label">УКП</span>
+                                    </label>
+                                    <label class="csi-division-card">
+                                        <input type="radio" id="sfn-tribe-obr" name="tribe-obr" value="sfn">
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-city"></i></span>
+                                        <span class="csi-division-label">СФН</span>
+                                    </label>
+                                    <label class="csi-division-card is-locked" aria-disabled="true">
+                                        <input type="radio" id="depo-tribe-obr" name="tribe-obr" value="depo" disabled>
+                                        <span class="csi-division-lock" aria-hidden="true"><i class="fas fa-lock"></i></span>
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-building-columns"></i></span>
+                                        <span class="csi-division-label">ДЕПО</span>
+                                    </label>
+                                    <label class="csi-division-card is-locked" aria-disabled="true" title="СберИнвестор">
+                                        <input type="radio" id="si-tribe-obr" name="tribe-obr" value="si" disabled aria-label="СИ (СберИнвестор)">
+                                        <span class="csi-division-lock" aria-hidden="true"><i class="fas fa-lock"></i></span>
+                                        <span class="csi-division-icon" aria-hidden="true"><i class="fas fa-arrow-trend-up"></i></span>
+                                        <span class="csi-division-label">СИ</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="form-group" id="sbszh-factory-group" hidden>
+                                    <label for="sbszh-factory-select" class="form-label">Фабрика</label>
+                                    <select id="sbszh-factory-select" class="form-control">
+                                        <option value="">Выберите фабрику</option>
+                                        <option value="НСЖ">НСЖ</option>
+                                        <option value="ИСЖ">ИСЖ</option>
+                                    </select>
+                                </div>
+                                <label for="theme-select" class="form-label" id="theme-label-obr">Тематика обращения</label>
+                                <select id="theme-select" class="form-control">
+                                    <option value="">Выберите тематику</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group obr-week-period-group">
+                                <label class="form-label csi-field-label">Период обращений</label>
+                                <div class="obr-week-picker">
+                                    <div class="obr-week-months" id="week-months"></div>
+                                </div>
+                                <div id="selected-weeks-summary" class="obr-weeks-summary is-empty"></div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="csi-submit-footer">
+                        <button type="submit" form="obr-form" class="csi-btn-primary" id="obr-submit-btn">
+                            <span id="obr-btn-text"><i class="fas fa-file-lines"></i> Сформировать отчёт</span>
+                        </button>
+                        <button type="button" class="csi-btn-clear" id="obr-clear-form-btn">Очистить</button>
+                    </div>
+                </div>
+                <div class="obr-results-panel" id="obr-results-panel">
+                    <div id="obr-results-content">
+                        <div id="obr-bro-default-table" class="obr-bro-default-table" hidden></div>
+                        <div id="obr-results-placeholder" class="csi-results-placeholder">
+                            <span class="obr-results-placeholder-icon" aria-hidden="true"><i class="fas fa-chart-column"></i></span>
+                            <p class="csi-results-placeholder-text">Выберите фабрику, чтобы увидеть статистику обращений.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="obr-report-view" class="obr-report-view" hidden>
+                    <svg width="0" height="0" aria-hidden="true" style="position:absolute" id="obr-paints">
+                        <defs>
+                            <linearGradient id="obr-silver" x2="0" y2="1">
+                                <stop stop-color="#bec6d6"/><stop offset=".08" stop-color="#929caf"/><stop offset="1" stop-color="#545b6e"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <aside class="obr-category-sidebar" aria-label="Подкатегории выбранной тематики">
+                        <h2 class="obr-category-list-heading">Категория обращений</h2>
+                        <div class="obr-report-monitor" id="obr-report-monitor" hidden></div>
+                        <nav id="obr-category-tree" class="obr-category-tree" aria-label="Подкатегории выбранной тематики"></nav>
+                        <div id="obr-category-status" class="obr-category-status" role="status" aria-live="polite"></div>
+                    </aside>
+                    <div class="obr-report-main">
+                        <div class="obr-report-topbar">
+                            <div class="obr-report-breadcrumb">
+                                Аналитика обращений / <span id="obr-report-breadcrumb-division"></span> / <span class="is-active" id="obr-report-breadcrumb-theme">Отчёт</span><span id="obr-report-breadcrumb-subcategory" hidden></span>
+                            </div>
+                            <button type="button" class="obr-report-back-btn" id="obr-report-back-btn">
+                                <i class="fas fa-arrow-left"></i> Назад
+                            </button>
+                            <button type="button" class="obr-report-download-btn" id="obr-report-download-btn" hidden aria-label="Скачать отчёт в HTML" title="Скачать отчёт в HTML">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+
+                        <div id="obr-selected-subcategory-summary" class="obr-selected-subcategory-summary"></div>
+                        <div class="obr-report-tabs-wrap" id="obr-report-tabs-wrap" hidden>
+                            <div class="obr-report-tabs-row">
+                                <div class="obr-report-period-tabs" id="obr-report-period-tabs" role="tablist" aria-label="Периоды отчёта"></div>
+                            </div>
+                        </div>
+                        <div id="obr-report-view-body" class="obr-report-view-body"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

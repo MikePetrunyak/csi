@@ -1,0 +1,476 @@
+/* Визуал как у «Обращений» (#0D1117, #11141B, --sber-green); разметка CSI без изменений */
+#csi-platform-report-root {
+  background: #0D1117;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.45;
+  box-sizing: border-box;
+  --bg: #0D1117;
+  --card: #11141B;
+  --card-2: #11141B;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #ffffff;
+  --muted: #b0b0b0;
+  --green: #4FCA65;
+  --teal: #4FCA65;
+  --red: #ff4444;
+}
+#csi-platform-report-root *,
+#csi-platform-report-root *::before,
+#csi-platform-report-root *::after {
+  box-sizing: border-box;
+}
+#csi-platform-report-root button,
+#csi-platform-report-root input,
+#csi-platform-report-root textarea,
+#csi-platform-report-root select,
+#csi-platform-report-root svg,
+#csi-platform-report-root svg text {
+  font-family: "Montserrat", sans-serif;
+}
+#csi-platform-report-root .page {
+  position: relative;
+  max-width: 1440px;
+  min-width: 1120px;
+  margin: 0 auto;
+  padding: 0 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+#csi-platform-report-root .csi-report-hero-shell {
+  position: relative;
+  display: block;
+  min-height: 280px;
+  margin-bottom: 0;
+  overflow: visible;
+  box-sizing: border-box;
+  z-index: 1;
+}
+#csi-platform-report-root .csi-report-hero-shell.has-meta-panes {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 320px;
+}
+#csi-platform-report-root .csi-report-hero-shell .hero-branding {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  max-width: min(760px, 100%);
+  z-index: 3;
+  padding-top: 136px;
+  padding-left: 64px;
+  margin-top: 0;
+}
+#csi-platform-report-root .csi-report-hero-shell.has-meta-panes .hero-branding {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+#csi-platform-report-root .csi-report-meta-panes {
+  position: relative;
+  flex: 0 0 min(400px, 38%);
+  width: min(400px, 38%);
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-self: stretch;
+  padding-bottom: 10px;
+  box-sizing: border-box;
+}
+#csi-platform-report-root .csi-report-meta-pane {
+  display: none;
+}
+#csi-platform-report-root .csi-report-meta-pane.is-active {
+  display: block;
+}
+#csi-platform-report-root .csi-report-meta-pane .meta-box,
+#csi-platform-report-root .csi-report-meta-pane .meta-box-grid {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+}
+#csi-platform-report-root .report-main-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.06;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+#csi-platform-report-root .report-subtitle {
+  font-size: 0.92rem;
+  line-height: 1.44;
+  color: #b0b0b0;
+  max-width: 640px;
+}
+#csi-platform-report-root header.hero {
+  position: relative;
+  min-height: 300px;
+  margin-bottom: 24px;
+}
+#csi-platform-report-root header.hero .hero-branding {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  max-width: min(620px, calc(100% - 500px));
+  z-index: 2;
+}
+#csi-platform-report-root .meta-box {
+  position: static;
+  top: auto;
+  right: auto;
+  width: 100%;
+  max-width: 400px;
+  z-index: auto;
+  padding: 14px 18px;
+}
+#csi-platform-report-root .meta-box-grid {
+  width: 100%;
+  max-width: 400px;
+}
+#csi-platform-report-root .meta-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 0;
+}
+#csi-platform-report-root .meta-row span {
+  display: block;
+}
+#csi-platform-report-root .meta-row strong {
+  display: block;
+}
+#csi-platform-report-root .meta-cell span {
+  display: block;
+}
+#csi-platform-report-root .meta-cell strong {
+  display: block;
+}
+#csi-platform-report-root .csi-report-tab-pane {
+  display: none;
+  flex-direction: column;
+  gap: 22px;
+}
+#csi-platform-report-root .csi-report-tab-pane.is-active {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-top: 10px;
+  width: 100%;
+}
+#csi-platform-report-root .analytics-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 0;
+}
+#csi-platform-report-root .card {
+  flex: none;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+#csi-platform-report-root .card:hover {
+  transform: none;
+}
+#csi-platform-report-root .card {
+  background: #11141B;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+#csi-platform-report-root .meta-box {
+  background: #11141B;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+#csi-platform-report-root .meta-row {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  color: #b0b0b0;
+  font-size: 0.78rem;
+}
+#csi-platform-report-root .meta-row strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+#csi-platform-report-root .section-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 18px;
+  padding: 0;
+}
+#csi-platform-report-root .csi-report-period-tabs {
+  gap: 6px;
+}
+#csi-platform-report-root .csi-report-period-tab {
+  padding: 8px 14px 7px 11px;
+  gap: 7px;
+  font-size: 0.74rem;
+  border-radius: 11px 11px 0 0;
+  background: #0D1117;
+  color: #b0b0b0;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+#csi-platform-report-root .csi-report-period-tab:hover:not(.is-active) {
+  color: #ffffff;
+  background: #11141B;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+#csi-platform-report-root .csi-report-period-tab.is-active {
+  background: #11141B;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+#csi-platform-report-root .csi-report-period-tab-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  color: #8b95a5;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+#csi-platform-report-root .csi-report-period-tab:hover:not(.is-active) .csi-report-period-tab-icon {
+  color: #b0b0b0;
+  background: rgba(255, 255, 255, 0.1);
+}
+#csi-platform-report-root .csi-report-period-tab.is-active .csi-report-period-tab-icon {
+  background: rgba(79, 202, 101, 0.2);
+  color: #4FCA65;
+}
+#csi-platform-report-root .analytics-left {
+  gap: 14px;
+}
+#csi-platform-report-root .card-insights {
+  padding: 14px 16px 12px;
+}
+#csi-platform-report-root .card-insights .section-title {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+#csi-platform-report-root .csi-dynamics-title,
+#csi-platform-report-root .csi-distribution-block .section-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+#csi-platform-report-root .insight {
+  gap: 9px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+#csi-platform-report-root .insight:last-child {
+  margin-bottom: 0;
+}
+#csi-platform-report-root .insight p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.48;
+  color: #e8ecf1;
+}
+#csi-platform-report-root .card-insights .insight-danger {
+  background: linear-gradient(100deg, rgba(255,77,90,.16) 0%, rgba(255,77,90,.05) 72%, rgba(18,22,29,.15) 100%);
+  border-color: rgba(255,77,90,.24);
+}
+#csi-platform-report-root .card-insights .insight-warning {
+  background: linear-gradient(100deg, rgba(240,106,60,.13) 0%, rgba(240,106,60,.04) 72%, rgba(18,22,29,.15) 100%);
+  border-color: rgba(240,106,60,.2);
+}
+#csi-platform-report-root [id^="appendix-drivers"] {
+  padding: 14px 16px 12px;
+}
+#csi-platform-report-root [id^="appendix-drivers"] .section-title {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+#csi-platform-report-root [id^="appendix-drivers"] table {
+  width: 100%;
+  border-collapse: collapse;
+}
+#csi-platform-report-root [id^="appendix-drivers"] thead th {
+  padding: 4px 10px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #b0b0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+#csi-platform-report-root [id^="appendix-drivers"] tbody td {
+  font-size: 0.86rem;
+  line-height: 1.42;
+}
+#csi-platform-report-root .driver-name {
+  display: inline;
+  line-height: 1.4;
+}
+#csi-platform-report-root [id^="additional-questions"] {
+  padding: 16px 18px;
+  margin-top: 0;
+}
+#csi-platform-report-root [id^="additional-questions"] .section-title {
+  margin-bottom: 16px;
+}
+#csi-platform-report-root .rating-questions-grid {
+  display: block;
+  column-count: 2;
+  column-gap: 18px;
+}
+#csi-platform-report-root .rating-q-block {
+  background: #11141B;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 0 0 16px;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  min-height: 0;
+  display: block;
+  box-sizing: border-box;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+}
+#csi-platform-report-root .rating-q-block .chart-wrap,
+#csi-platform-report-root .rating-q-block .chart-wrap-compact {
+  align-items: start;
+  min-height: 0;
+  height: auto;
+}
+#csi-platform-report-root .rating-q-block .card-dynamics,
+#csi-platform-report-root .rating-q-block .csi-dynamics-body {
+  min-height: 0;
+  height: auto;
+}
+#csi-platform-report-root .rating-q-title {
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+#csi-platform-report-root .rating-q-meta {
+  font-size: 0.72rem;
+  margin-bottom: 10px;
+}
+#csi-platform-report-root [id^="appendix-problems"],
+#csi-platform-report-root [id^="appendix-comments"] {
+  padding: 16px 18px 18px;
+  margin-top: 0;
+}
+#csi-platform-report-root [id^="appendix-problems"] .section-title,
+#csi-platform-report-root [id^="appendix-comments"] .section-title {
+  margin-bottom: 14px;
+}
+#csi-platform-report-root .comment-details {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+#csi-platform-report-root .comment-details:last-child {
+  margin-bottom: 0;
+}
+#csi-platform-report-root .problems-question-group {
+  margin-bottom: 12px;
+}
+#csi-platform-report-root .problems-question-group:last-child {
+  margin-bottom: 0;
+}
+#csi-platform-report-root .comment-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  list-style: none;
+}
+#csi-platform-report-root .comment-question {
+  flex: 1;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+  min-width: 0;
+}
+#csi-platform-report-root .comment-count {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  color: #b0b0b0;
+}
+#csi-platform-report-root .comment-body {
+  padding: 12px 14px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+#csi-platform-report-root .problems-question-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+#csi-platform-report-root .problem-details {
+  background: rgba(0, 0, 0, 0.2);
+}
+#csi-platform-report-root .problem-quotes {
+  margin-top: 8px;
+}
+#csi-platform-report-root .client-quote {
+  margin-top: 2px;
+  padding: 10px 12px 10px 16px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+#csi-platform-report-root .appendix-block {
+  margin-top: 10px;
+}
+#csi-platform-report-root .appendix-block:first-child {
+  margin-top: 0;
+}
+#csi-platform-report-root .appendix-table th,
+#csi-platform-report-root .appendix-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.76rem;
+  text-align: left;
+  vertical-align: top;
+}
+#csi-platform-report-root .footer {
+  margin-top: 4px;
+  padding: 16px 0 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: transparent;
+  color: #b0b0b0;
+  font-size: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#csi-platform-report-root .chart-side .big {
+  color: #4FCA65;
+}
+#csi-platform-report-root .line-chart polyline {
+  stroke: #4FCA65 !important;
+}
+#csi-platform-report-root .line-chart circle {
+  fill: #4FCA65 !important;
+  stroke: #0D1117 !important;
+}
+#csi-platform-report-root .line-chart,
+#csi-platform-report-root .bar-chart {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+}

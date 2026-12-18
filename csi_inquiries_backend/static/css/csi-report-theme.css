@@ -1,0 +1,138 @@
+#csi-platform-report-root {
+    --csi-report-gutter: 22px;
+    --csi-heading-indent: 64px;
+    --csi-report-bg: var(--bg-primary, #0C1118);
+    --csi-card-shadow: inset 1px 1px 1px #ffffff12, inset -1px -1px 1px #080a113d,
+                       -3px -4px 10px #ffffff06, 5px 7px 14px #090b1266;
+    background: var(--csi-report-bg);
+    color: #f4f6fb;
+    font-variant-numeric: tabular-nums;
+    color-scheme: dark;
+}
+#csi-platform-report-root .page {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    padding: 0 var(--csi-report-gutter) 24px;
+}
+#csi-platform-report-root .csi-report-hero-shell,
+#csi-platform-report-root .csi-report-hero-shell.has-meta-panes {
+    display: block;
+    min-height: 300px;
+    width: calc(100% + 2 * var(--csi-report-gutter));
+    margin: 0 calc(-1 * var(--csi-report-gutter));
+    padding: 0 var(--csi-report-gutter) 8px;
+}
+#csi-platform-report-root .csi-report-hero-shell .hero-branding {
+    max-width: min(760px, 100%);
+    padding: 124px 0 12px var(--csi-heading-indent);
+}
+#csi-platform-report-root .hero-branding .report-main-title {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -.02em;
+}
+#csi-platform-report-root .hero-branding .report-subtitle {
+    max-width: 640px;
+    margin: 0;
+    color: #b0b0b0;
+    font-size: .92rem;
+    line-height: 1.44;
+}
+#csi-platform-report-root .csi-report-meta-panes {
+    width: auto;
+    margin-top: 8px;
+    padding-bottom: 0;
+}
+#csi-platform-report-root #csi-report-tabs-wrap {
+    position: relative;
+    z-index: 2;
+    margin: 14px 0 8px var(--csi-heading-indent);
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+#csi-platform-report-root #csi-report-tabs-wrap[hidden] {
+    display: none;
+}
+#csi-platform-report-root #csi-report-tabs-wrap .obr-report-tabs-row {
+    display: flex;
+    padding: 0;
+}
+#csi-platform-report-root #csi-report-period-tabs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 6px;
+    margin: -4px -6px;
+    flex-wrap: wrap;
+    overflow: visible;
+}
+#csi-platform-report-root #csi-report-period-tabs .obr-report-period-tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    bottom: 0;
+    min-width: 108px;
+    padding: 8px 18px;
+    border: 1px solid #ffffff08;
+    border-radius: 30px;
+    background: linear-gradient(150deg,#333742,#282b35);
+    box-shadow: inset 1px 1px 1px #ffffff0e, -2px -2px 6px #ffffff06, 3px 4px 8px #0b0d155e;
+    color: #c8cdda;
+    font: 500 .72rem/1.2 'Montserrat', sans-serif;
+    white-space: nowrap;
+    cursor: pointer;
+}
+#csi-platform-report-root #csi-report-period-tabs .obr-report-period-tab:hover {
+    color: #fff;
+    border-color: #fff;
+}
+#csi-platform-report-root #csi-report-period-tabs .obr-report-period-tab.is-active {
+    color: #191c24;
+    border-color: #fff;
+    background: linear-gradient(160deg,#fff,#d5dbe6);
+    box-shadow: 0 3px 6px #090b1259, inset 0 -2px 3px #76839940;
+}
+#csi-platform-report-root #csi-report-period-tabs .obr-report-period-tab:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+}
+#csi-platform-report-root :is(.card, .meta-box) {
+    background: #11141B;
+    border: 1px solid #ffffff05;
+    border-radius: 20px;
+    box-shadow: var(--csi-card-shadow);
+}
+#csi-platform-report-root .section-title {
+    color: #f4f6fb;
+    letter-spacing: -.018em;
+}
+#csi-modal #csi-report-view,
+#csi-modal .csi-report-main,
+#csi-modal .csi-report-topbar,
+#csi-modal .csi-report-view-body {
+    background: var(--bg-primary, #0C1118);
+}
+#csi-modal .csi-report-topbar :is(.csi-report-back-btn,.csi-report-download-btn) {
+    border: 1px solid #ffffff08;
+    border-radius: 12px;
+    background: linear-gradient(150deg,#333742,#282b35);
+    box-shadow: inset 1px 1px 1px #ffffff0e, -2px -2px 6px #ffffff06, 3px 4px 8px #0b0d155e;
+}
+@media (max-width: 900px) {
+    #csi-platform-report-root .analytics-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+@media (max-width: 500px) {
+    #csi-platform-report-root {
+        --csi-report-gutter: 16px;
+        --csi-heading-indent: 0px;
+    }
+}

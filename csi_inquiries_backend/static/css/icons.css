@@ -1,0 +1,67 @@
+/* Font Awesome Free 6.4.2, see fonts/FontAwesome-LICENSE.txt */
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-display: block;
+  src: url(/static/fonts/fa-solid-900.woff2) format("woff2");
+}
+.fas, .fa-solid, .fa {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+.fa-arrow-left::before { content: "\f060"; }
+.fa-arrow-right-from-bracket::before { content: "\f08b"; }
+.fa-arrow-trend-down::before { content: "\e097"; }
+.fa-arrow-trend-up::before { content: "\e098"; }
+.fa-briefcase::before { content: "\f0b1"; }
+.fa-building-columns::before { content: "\f19c"; }
+.fa-bullhorn::before { content: "\f0a1"; }
+.fa-bullseye::before { content: "\f140"; }
+.fa-calculator::before { content: "\f1ec"; }
+.fa-calendar-days::before { content: "\f073"; }
+.fa-chalkboard-user::before { content: "\f51c"; }
+.fa-chart-column::before { content: "\e0e3"; }
+.fa-chart-line::before { content: "\f201"; }
+.fa-chart-pie::before { content: "\f200"; }
+.fa-chart-simple::before { content: "\e473"; }
+.fa-chevron-down::before { content: "\f078"; }
+.fa-chevron-left::before { content: "\f053"; }
+.fa-chevron-up::before { content: "\f077"; }
+.fa-circle-plus::before { content: "\f055"; }
+.fa-circle-question::before { content: "\f059"; }
+.fa-city::before { content: "\f64f"; }
+.fa-coins::before { content: "\f51e"; }
+.fa-comment-dots::before { content: "\f4ad"; }
+.fa-cubes::before { content: "\f1b3"; }
+.fa-desktop::before { content: "\f390"; }
+.fa-download::before { content: "\f019"; }
+.fa-exclamation-triangle::before { content: "\f071"; }
+.fa-file-circle-check::before { content: "\e5a0"; }
+.fa-file-invoice::before { content: "\f570"; }
+.fa-file-lines::before { content: "\f15c"; }
+.fa-gear::before { content: "\f013"; }
+.fa-gift::before { content: "\f06b"; }
+.fa-id-card::before { content: "\f2c2"; }
+.fa-layer-group::before { content: "\f5fd"; }
+.fa-list::before { content: "\f03a"; }
+.fa-lock::before { content: "\f023"; }
+.fa-mobile-screen-button::before { content: "\f3cd"; }
+.fa-money-bill-transfer::before { content: "\e528"; }
+.fa-percent::before { content: "\25"; }
+.fa-piggy-bank::before { content: "\f4d3"; }
+.fa-puzzle-piece::before { content: "\f12e"; }
+.fa-receipt::before { content: "\f543"; }
+.fa-route::before { content: "\f4d7"; }
+.fa-scale-balanced::before { content: "\f24e"; }
+.fa-shield-halved::before { content: "\f3ed"; }
+.fa-shield-heart::before { content: "\e574"; }
+.fa-stopwatch::before { content: "\f2f2"; }
+.fa-times::before { content: "\f00d"; }
+.fa-user-graduate::before { content: "\f501"; }
+.fa-user-shield::before { content: "\f505"; }
+.fa-wallet::before { content: "\f555"; }

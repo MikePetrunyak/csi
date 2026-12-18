@@ -1,0 +1,206 @@
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram name="CSI и обращения" id="reports">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="1220" pageHeight="1016" background="#FFFFFF" math="0" arrows="1" connect="1" guides="1" tooltips="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=36;fillColor=#F1F5F9;strokeColor=#ADBDCC;strokeWidth=1.5;html=0;whiteSpace=wrap;">
+          <mxGeometry x="248" y="24" width="724" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="start" value="CSI и обращения" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=29;fontStyle=1;fontColor=#182E42;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="8.5" width="724" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="entry" parent="start" value="Пользователь открывает страницу и выбирает модуль" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="47.5" width="724" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="entry-code" parent="start" value="GET /csi   ·   app.py → templates/csi.html → static/js/dialogs.js" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="80.5" width="724" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="step-1" parent="1" value="" vertex="1" style="ellipse;html=0;fillColor=#EFF3F7;strokeColor=none;">
+          <mxGeometry x="591" y="245" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="step-1-number" parent="step-1" value="1" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="6.5" width="38" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="step-1-name" parent="1" value="Выбор" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="550" y="293.0" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2" parent="1" value="" vertex="1" style="ellipse;html=0;fillColor=#EFF3F7;strokeColor=none;">
+          <mxGeometry x="591" y="457" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2-number" parent="step-2" value="2" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="6.5" width="38" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="step-2-name" parent="1" value="Данные" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="550" y="505.0" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="step-3" parent="1" value="" vertex="1" style="ellipse;html=0;fillColor=#EFF3F7;strokeColor=none;">
+          <mxGeometry x="591" y="671" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="step-3-number" parent="step-3" value="3" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="6.5" width="38" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="step-3-name" parent="1" value="Просмотр" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="550" y="719.0" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="step-4" parent="1" value="" vertex="1" style="ellipse;html=0;fillColor=#EFF3F7;strokeColor=none;">
+          <mxGeometry x="591" y="878" width="38" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="step-4-number" parent="step-4" value="4" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="6.5" width="38" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="step-4-name" parent="1" value="Экспорт" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="550" y="926.0" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#E9F3FF;strokeColor=#89B9EF;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="26" y="196" width="520" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1-title" parent="csi-1" value="Оценки CSI" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="16.5" width="520" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1-a" parent="csi-1" value="Дивизион и номер триггера" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1-b" parent="csi-1" value="Период — месяц, диапазон месяцев или год" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="88.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1-code" parent="csi-1" value="GET /api/csi-broker-report/catalog" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="125.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-1-arrow" edge="1" parent="1" source="start" target="csi-1" style="edgeStyle=none;html=0;rounded=0;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#3279BA;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="465.2" y="161" />
+              <mxPoint x="286.0" y="161" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="csi-2" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#FFFFFF;strokeColor=#89B9EF;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="26" y="406" width="520" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-2-title" parent="csi-2" value="Сервер ищет триггер в JSON" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#182E42;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="18.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-2-a" parent="csi-2" value="Папка «База CSI» · файлы по месяцам и годам" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-2-b" parent="csi-2" value="csi/routes.py → csi/reports.py" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="93.5" width="520" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-2-code" parent="csi-2" value="GET /api/csi-broker-report-view" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="129.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-2-arrow" edge="1" parent="1" source="csi-1" target="csi-2" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#3279BA;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#FFFFFF;strokeColor=#89B9EF;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="26" y="620" width="520" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3-title" parent="csi-3" value="Сервер готовит отчёт CSI" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#182E42;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="18.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3-a" parent="csi-3" value="Браузер получает фрагменты HTML в JSON" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3-b" parent="csi-3" value="и показывает оценки, динамику и комментарии." vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="88.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3-code" parent="csi-3" value="csi/html.py → static/js/csi.js" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="129.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-3-arrow" edge="1" parent="1" source="csi-2" target="csi-3" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#3279BA;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-4" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#F7FBFF;strokeColor=#89B9EF;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="26" y="834" width="520" height="154" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-4-title" parent="csi-4" value="Сервер собирает HTML" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="16.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-4-a" parent="csi-4" value="Браузер запрашивает файл для выбранных периодов." vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="61.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-4-code" parent="csi-4" value="GET /api/csi-broker-report-download" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#1154A1;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="107.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="csi-4-arrow" edge="1" parent="1" source="csi-3" target="csi-4" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#3279BA;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#E2F7F1;strokeColor=#78C8B6;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="674" y="196" width="520" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1-title" parent="inquiries-1" value="Анализ обращений" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="16.5" width="520" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1-a" parent="inquiries-1" value="Дивизион, тема и выбранные недели" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1-b" parent="inquiries-1" value="Для СБСЖ выбирают фабрику и операцию" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="88.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1-code" parent="inquiries-1" value="GET /api/broker-week-reports" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="125.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-1-arrow" edge="1" parent="1" source="start" target="inquiries-1" style="edgeStyle=none;html=0;rounded=0;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#18856F;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754.8" y="161" />
+              <mxPoint x="934.0" y="161" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inquiries-2" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#FFFFFF;strokeColor=#78C8B6;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="674" y="406" width="520" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-2-title" parent="inquiries-2" value="Сервер отдаёт JSON за неделю" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#182E42;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="18.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-2-a" parent="inquiries-2" value="Папка «База Обращения» · файлы по дивизионам" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-2-b" parent="inquiries-2" value="inquiries/routes.py · СБСЖ → inquiries/factories.py" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontStyle=1;fontColor=#4B6175;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="93.5" width="520" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-2-code" parent="inquiries-2" value="GET /api/broker-week-report" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="129.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-2-arrow" edge="1" parent="1" source="inquiries-1" target="inquiries-2" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#18856F;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#FFFFFF;strokeColor=#78C8B6;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="674" y="620" width="520" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3-title" parent="inquiries-3" value="Браузер сравнивает недели" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#182E42;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="18.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3-a" parent="inquiries-3" value="По данным из JSON браузер строит таблицу" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="59.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3-b" parent="inquiries-3" value="и графики по темам и подкатегориям." vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="88.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3-code" parent="inquiries-3" value="static/js/inquiries.js" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="129.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-3-arrow" edge="1" parent="1" source="inquiries-2" target="inquiries-3" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#18856F;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-4" parent="1" value="" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=32;fillColor=#F4FCF9;strokeColor=#78C8B6;strokeWidth=1.8;html=0;whiteSpace=wrap;">
+          <mxGeometry x="674" y="834" width="520" height="154" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-4-title" parent="inquiries-4" value="Браузер собирает HTML" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="16.5" width="520" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-4-a" parent="inquiries-4" value="В файле сохраняются вкладки выбранных недель." vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#344D63;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="61.5" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-4-code" parent="inquiries-4" value="downloadObrBrokerReportHtml()" vertex="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=nowrap;rounded=0;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontStyle=1;fontColor=#006B56;spacing=0;connectable=0;resizable=1;">
+          <mxGeometry x="0" y="107.0" width="520" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiries-4-arrow" edge="1" parent="1" source="inquiries-3" target="inquiries-4" style="edgeStyle=none;html=0;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#18856F;strokeWidth=2.5;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

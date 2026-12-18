@@ -1,0 +1,80 @@
+.csi-metrics {
+    container: csi-metrics / inline-size;
+    width: 100%;
+    flex: none;
+    margin: 0;
+}
+.page > .csi-metrics { margin-bottom: 20px; }
+.csi-metrics > dl {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr 1fr 1.1fr 2.25fr 1.65fr;
+    gap: 12px;
+    margin: 0;
+}
+.csi-metric {
+    min-width: 0;
+    padding: 13px 15px;
+    border-radius: 17px;
+    background: #11141b;
+    box-shadow: var(--csi-card-shadow, inset 1px 1px 1px #ffffff12, 3px 5px 12px #080a113d);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+.csi-metric dt {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 8px;
+    color: #bfc6d4;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+}
+.csi-metric dt svg {
+    flex: none;
+    fill: none;
+    stroke: #f4f6fb;
+    stroke-width: 1.8;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+.csi-metric dd {
+    margin: 0;
+    color: #f4f6fb;
+    font-size: 22px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+}
+.csi-metric dd span {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #bfc6d4;
+}
+.csi-metric--driver dd,
+.csi-metric--trigger dd {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+    text-wrap: balance;
+}
+.csi-metric--driver dd { color: #ff7774; }
+
+@container csi-metrics (width < 1250px) {
+    .csi-metrics > dl { grid-template-columns: 1fr 1.35fr 1fr 1fr; }
+    .csi-metric--driver, .csi-metric--trigger { grid-column: span 2; }
+}
+@container csi-metrics (width < 750px) {
+    .csi-metrics > dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .csi-metric { padding: 12px; }
+}
+@container csi-metrics (width < 430px) {
+    .csi-metrics > dl { grid-template-columns: 0.88fr 1.12fr; }
+    .csi-metric dt { font-size: 11px; gap: 5px; }
+    .csi-metric dd span { font-size: 11px; }
+}
+@container csi-metrics (width < 320px) {
+    .csi-metrics > dl { grid-template-columns: minmax(0, 1fr); }
+    .csi-metric--driver, .csi-metric--trigger { grid-column: auto; }
+}
